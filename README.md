@@ -49,3 +49,9 @@ I explored student data and practiced different statistical methods to understan
 This project gave me an opportunity to apply the statistical concepts learned during training to a real dataset using Python.
 
 It helped me improve my understanding of Statistics and gain practical experience in data analysis.
+
+## Dataset Source
+
+The dataset was downloaded from Kaggle.
+
+[Student Performance Factors Dataset](https://www.kaggle.com/datasets/lainguyn123/student-performance-factors)
